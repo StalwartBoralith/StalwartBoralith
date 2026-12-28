@@ -5,7 +5,7 @@
 
 
  <p align="center">
-$\color{#9496FB}{\textbf{“ I'm screaming, I love you so. ”}}$
+$\color{#7FA2C2}{\textbf{“ I'm screaming, I love you so. ”}}$
 </p>
 ⠀
 <p align="center">
