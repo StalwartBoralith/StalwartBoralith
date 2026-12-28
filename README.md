@@ -5,27 +5,13 @@
 
 
  <p align="center">
-$\color{#45A3A5}{\textbf{“ I'm screaming, I love you so ”}}$
+$\color{#9496FB}{\textbf{“ I'm screaming, I love you so. ”}}$
 </p>
 ⠀
 <p align="center">
-  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_8b824a0919d5d0fb5214bdae958d4ef4_e99f5d9e_2048%20(1).png" alt="divider"/>
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_fedbc052fb33da97e7c8e8245153456b_1ca268b3_2048.png" alt="divider"/>
 </p>
 
- <p align="center">
-$\color{#246784}{\textbf{ Call me Ciel, any/all prns. Autistic Phys Disabled OSDD System, please bear this in mind! }}$
+<p align="center">
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/730552261-c1c330f2-c263-4c37-942c-8b545784f27e%20(1).png" alt="info" width="500">
 </p>
-   <p align="center">
-$\color{#31487A}{\textbf{ Interaction and c+h is encouraged! Whisper to get my attention! }}$
-</p>
-
-⠀
-
-<div align="center">
-  <a href="https://aozoranomemory.atabook.org/">〔atabook〕</a> ♡ 
-  <a href="https://aozora-no-memory.straw.page/">〔strawpage〕</a> ♡
-  <a href="https://artfight.net/~aozoranomemory">〔artfight〕</a> ♡
-  <a href="https://en.pronouns.page/@AozoraNoMemory">〔prnspage〕</a> ♡
-  <a href="https://guns.lol/aozoranomemory">〔guns〕</a> 
-</div>
-
