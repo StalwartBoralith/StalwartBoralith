@@ -3,11 +3,6 @@
   <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_90ba77565e228607362487aa59c4636a_d6364633_1280%20(1)%20(3).png" alt="scott jumpscare"/>
 </p>
 
-
- <p align="center">
-$\color{#7FA2C2}{\textbf{“ I'm screaming, I love you so. ”}}$
-</p>
-⠀
 <p align="center">
   <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_fedbc052fb33da97e7c8e8245153456b_1ca268b3_2048.png" alt="divider"/>
 </p>
