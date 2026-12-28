@@ -1,4 +1,4 @@
-
+<div align="center">
 <p align="center">
   <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_9193b834e6135c8dc1377526eb3d7560_a9949a6e_2048%20(1)%20(5)%20(1).png" alt="scott jumpscare"/>
 </p>
@@ -19,3 +19,9 @@
 <p align="center">
  ᵃᶜ﹕ ᵐⁱˡˡᵃˢᵗᵃʳⁱᵃ
 </p>
+
+<details>
+<summary>SMPs I care for ⤸</summary>
+The Flight , Life Series , Pantheon SMP , Vampires SMP , Empires s1 + s2 , Harvest Nights , Witchcraft , Festivale , + more i forget. I watch basically anything w/ scott in
+</details>
+  </div>
