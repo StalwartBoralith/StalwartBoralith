@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_9e737f3ab837b5b69645c7dea2fe1b86_ef1ac978_2048%20(2).png" alt="scott jumpscare"/>
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_9193b834e6135c8dc1377526eb3d7560_a9949a6e_2048%20(1)%20(1).png" alt="scott jumpscare"/>
 </p>
 
 <p align="center">
