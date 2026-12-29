@@ -22,6 +22,6 @@
 
 <details>
 <summary>SMPs I care for ⤸</summary>
-The Flight , Life Series , Pantheon SMP , Vampires SMP , Empires s1 + s2 , Harvest Nights , Witchcraft , Festivale , + more i forget. I watch basically anything w/ scott in
+The Flight , Life Series , Bannerfall , Pantheon SMP , Vampires SMP , Empires s1 + s2 , Harvest Nights , Witchcraft , Festivale , + more i forget. I watch basically anything w/ scott in
 </details>
   </div>
