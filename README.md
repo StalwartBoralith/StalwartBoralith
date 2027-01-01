@@ -1,4 +1,5 @@
 <p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=18&pause=1000&color=333B6A&center=true&vCenter=true&width=435&lines=+%E2%8C%9EI+picked+up+the+knife+and+slashed+off+their+hands.%E2%8C%9D" alt="Typing SVG" width=600/></a>
   <img src="https://file.garden/aPvAQU9PkXWKuMWE/New%20Project%20(8).png" alt=""/> 
 </p>
 <p align="center">
