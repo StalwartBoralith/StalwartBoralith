@@ -13,4 +13,4 @@
   </br>
   </br>
   </br>
-  ꒰ [atabook](https://theunreturning.atabook.org/) ︵ [pluralkit](https://pluralkit.xyz/f/xaaecx) ︵ [strawpage](https://the-unreturning.straw.page/) ꒱
+  
