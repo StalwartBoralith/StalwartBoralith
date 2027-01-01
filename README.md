@@ -13,4 +13,4 @@
   </br>
   </br>
   </br>
-  $\color{#D33F0C}{\textbf{꒰}}$ [atabook](https://theunreturning.atabook.org/) $\color{#E1B18C}{\textbf{︵}}$ [pluralkit](https://pluralkit.xyz/f/xaaecx) $\color{#E1B18C}{\textbf{︵}}$ [strawpage](https://the-unreturning.straw.page/) $\color{#D33F0C}{\textbf{꒱}}$
+  ꒰ [atabook](https://theunreturning.atabook.org/) ︵ [pluralkit](https://pluralkit.xyz/f/xaaecx) ︵ [strawpage](https://the-unreturning.straw.page/) ꒱
